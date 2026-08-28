@@ -1,0 +1,6 @@
+Flask
+pandas
+scikit-learn
+joblib
+twilio==8.9.0
+requests
